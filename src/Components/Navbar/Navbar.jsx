@@ -5,9 +5,9 @@ function Navbar() {
 
       <div className="collapse navbar-collapse">
         <ul className="navbar-nav ms-auto">
-          <li className="nav-item"><a className="nav-link" href="#">Buy</a></li>
+          <li className="nav-item"><a className="nav-link" href="#" >Buy</a></li>
           <li className="nav-item"><a className="nav-link" href="#">Rent</a></li>
-          <li className="nav-item"><a className="nav-link" href="#">Login</a></li>
+          <li className="nav-item"><a className="nav-link" href="#">Login </a></li>
         </ul>
       </div>
     </nav>

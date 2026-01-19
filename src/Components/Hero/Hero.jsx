@@ -1,4 +1,4 @@
-function Search() {
+function Hero() {
   return (
     <div className="bg-light p-5 text-center">
       <h1 className="fw-bold">Find Your Perfect Home</h1>
@@ -16,4 +16,4 @@ function Search() {
   )
 }
 
-export default Search
+export default Hero

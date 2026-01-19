@@ -4,14 +4,18 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 import Navbar from './Components/Navbar/Navbar'
-import Search from './Components/Search/Search'
+import Hero from './Components/Hero/Hero'
+import Footer from './Components/Footer/Footer'
+
+import PropertyCard from './Components/PropertyCard/PropertyCard'
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
     <Navbar />
     <Hero />
+    <PropertyCard />
+    <Footer />
     </>
   )
 }
